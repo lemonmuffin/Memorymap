@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/place_info_sheet"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@android:color/white">
+
+    <Button
+        android:id="@+id/btnClose"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="right"
+        android:text="닫기"
+        android:layout_marginTop="8dp"/>
+
+    <TextView
+        android:id="@+id/placeName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="장소 이름"
+        android:textSize="18sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/placeRating"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="별점 또는 기록없음"
+        android:textSize="16sp"/>
+
+    <Button
+        android:id="@+id/btnAddMemo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="기록 남기기"
+        android:layout_marginTop="16dp"/>
+
+    <Button
+        android:id="@+id/btnDeleteMemo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="기록 지우기"
+        android:layout_marginTop="16dp"/>
+</LinearLayout>
